@@ -50,11 +50,11 @@ footer{text-align:center;padding:2rem;font-size:.8rem;color:#888}
 <input id="p" placeholder="Praia base">
 <button onclick="pub()">Entrar no quadro (+15 XP)</button></div>
 <div class="card"><h2>👩‍🏫 Quadro de mentorias</h2><div id="lista"></div></div>
-<div class="card"><p>Conte sua história na <a href='https://acarolmourad-commits.github.io/asf-comunidade/'>ASF Comunidade</a>!</p></div>
-<div class="card"><h2>🌐 Ecossistema ASF</h2><p>Este app faz parte da constelação ASF — Associação de Surf Feminino. Ganhe XP aqui e veja seu progresso no <a href="https://acarolmourad-commits.github.io/asf-ranking/">ASF Ranking</a>. App principal: <a href="https://acarolmourad-commits.github.io/asf-app/">ASF App</a>.</p></div>
+<div class="card"><p>Conte sua história na <a href='https://comunidade.asf.surf/'>ASF Comunidade</a>!</p></div>
+<div class="card"><h2>🌐 Ecossistema ASF</h2><p>Este app faz parte da constelação ASF — Associação de Surf Feminino. Ganhe XP aqui e veja seu progresso no <a href="https://ranking.asf.surf/">ASF Ranking</a>. App principal: <a href="https://asf.surf/">ASF App</a>.</p></div>
 </main>
 <div class="xp">⭐ XP: <span id="xp">0</span></div>
-<footer>ASF — Associação de Surf Feminino · Feito com 🌊 e 💜 · <a href="https://acarolmourad-commits.github.io/">hub</a> · <a href="https://acarolmourad-commits.github.io/asf-app/">asf-app</a></footer>
+<footer>ASF — Associação de Surf Feminino · Feito com 🌊 e 💜 · <a href="https://asf.surf/">hub</a> · <a href="https://asf.surf/">asf-app</a></footer>
 <script>
 const XP=()=>parseInt(localStorage.getItem('asf_xp')||'0');
 function addXP(n){localStorage.setItem('asf_xp',XP()+n);document.getElementById('xp').textContent=XP();}
